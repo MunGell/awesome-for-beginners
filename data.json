@@ -2060,6 +2060,15 @@
                 "TypeScript"
             ],
             "description": "Read-only mode for AI browser agents: a Chrome extension that refuses write requests (send, post, edit, delete) on guarded sites before they leave the browser"
+        },
+        {
+            "name": "deja-vu",
+            "link": "https://github.com/vshulcz/deja-vu",
+            "label": "good first issue",
+            "technologies": [
+                "Go"
+            ],
+            "description": "Memory for coding agents, built from the session files they already write to disk: search, recall over MCP, and automatic recall across Claude Code, Codex, Cursor, opencode, and 40+ agents."
         }
     ]
         }
