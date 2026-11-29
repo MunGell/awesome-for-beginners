@@ -2032,6 +2032,15 @@
             "description": "A simple framework that automates ML/DL workflows by providing prebuilt trainers, templates, logging, configuration management, and much more."
         },
         {
+            "name": "DIO",
+            "link": "https://github.com/nisaral/DIO",
+            "label": "good first issue",
+            "technologies": [
+                "Python"
+            ],
+            "description": "OpenAI-compatible LLM gateway that learns each backend's latency online and routes across vLLM, SGLang, TGI and Ollama."
+        },
+        {
             "name": "Img2Num",
             "link": "https://github.com/Ryan-Millard/Img2Num",
             "label": "good first issue",
