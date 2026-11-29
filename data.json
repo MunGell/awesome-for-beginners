@@ -2060,6 +2060,16 @@
                 "TypeScript"
             ],
             "description": "An open-source, offline-first desktop toolkit for editing, organizing, converting, compressing, securing, and OCRing PDF files locally."
+        },
+        {
+            "name": "MailGate",
+            "link": "https://github.com/Dicka18/mailgate",
+            "label": "good first issue",
+            "technologies": [
+                "TypeScript",
+                "JavaScript"
+            ],
+            "description": "Self-hosted disposable email infrastructure and MCP server for AI agents and automated E2E testing, with OTP and magic-link extraction."
         }
     ]
 }
