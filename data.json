@@ -1514,15 +1514,6 @@
             "description": "Opensource customer support platform which can be an alternative to Intercom, Zendesk, Drift, Crisp etc."
         },
         {
-            "name": "multiwoven",
-            "link": "https://github.com/Multiwoven/multiwoven",
-            "label": "good first issue",
-            "technologies": [
-                "Ruby"
-            ],
-            "description": "The open-source reverse ETL, data activation platform for modern data teams."
-        },
-        {
             "name": "Ruby on Rails",
             "link": "https://github.com/rails/rails",
             "label": "good first issue",
