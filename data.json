@@ -2032,6 +2032,15 @@
             "description": "A simple framework that automates ML/DL workflows by providing prebuilt trainers, templates, logging, configuration management, and much more."
         },
         {
+            "name": "Shramko Goggles Link",
+            "link": "https://github.com/AndriiShramko/shramko-goggles-link",
+            "label": "good first issue",
+            "technologies": [
+                "Python"
+            ],
+            "description": "Mirrors a PC screen into DJI Goggles 3 over USB to fly FPV simulators in the goggles, with head tracking. Beginner tasks: README translations, unit tests and research, each with a ready prompt for an AI agent."
+        },
+        {
             "name": "Img2Num",
             "link": "https://github.com/Ryan-Millard/Img2Num",
             "label": "good first issue",
