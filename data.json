@@ -863,6 +863,15 @@
             "description": "Working hours time tracker app based on Electron and Javascript."
         },
         {
+            "name": "Toolfrnd",
+            "link": "https://github.com/Asadilyas1/toolfrnd",
+            "label": "good first issue",
+            "technologies": [
+                "JavaScript"
+            ],
+            "description": "A privacy-first collection of 35+ free browser-based online tools - calculators, converters, developer utilities, PDF and image tools. Vanilla JS with no build step, perfect for beginners learning web development."
+        },
+        {
             "name": "cypress",
             "link": "https://github.com/cypress-io/cypress",
             "label": "good first issue",
