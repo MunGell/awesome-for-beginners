@@ -189,6 +189,7 @@ If you would like to be guided through how to contribute to a repository on GitH
 - [nuclear](https://github.com/nukeop/nuclear) _(label: good first issue)_ <br> Multiplatform music player that streams from free sources.
 - [p5.js](https://github.com/processing/p5.js) _(label: good first issue)_ <br> p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web.
 - [pixi.js](https://github.com/pixijs/pixijs) _(label: 🤩 Good First PR)_ <br> A 2D JavaScript Renderer
+- [PlumbCheck](https://github.com/stepan4002/plumbcheck) _(label: good first issue)_ <br> Unit tests for what AI agents do: replays tool calls from fixtures and fails on forbidden or unapproved actions.
 - [Posnic](https://github.com/Posnic/POS) _(label: good first issue)_ <br> Offline-first open source POS and billing software for retail shops and restaurants, with online/offline workflows.
 - [PouchDB](https://github.com/apache/pouchdb) _(label: help-wanted)_ <br> PouchDB is a pocket-sized database.
 - [ramda-adjunct](https://github.com/char0n/ramda-adjunct) _(label: help-wanted)_ <br> Ramda Adjunct is the most popular and most comprehensive set of functional utilities for use with Ramda, providing a variety of useful, well tested functions with excellent documentation.
