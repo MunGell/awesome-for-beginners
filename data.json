@@ -2060,6 +2060,17 @@
                 "TypeScript"
             ],
             "description": "An open-source, offline-first desktop toolkit for editing, organizing, converting, compressing, securing, and OCRing PDF files locally."
+        },
+        {
+            "name": "Vi",
+            "link": "https://github.com/victor-folorunso/vi-studio",
+            "label": "good first issue",
+            "technologies": [
+                "TypeScript",
+                "Svelte",
+                "Rust"
+            ],
+            "description": "Beginner-friendly language and IDE for building mobile apps; compiles to React Native"
         }
     ]
 }
