@@ -2060,6 +2060,16 @@
                 "TypeScript"
             ],
             "description": "An open-source, offline-first desktop toolkit for editing, organizing, converting, compressing, securing, and OCRing PDF files locally."
+        },
+        {
+            "name": "Blackcoin Core (Blackcoin-Dev)",
+            "link": "https://github.com/Blackcoin-Dev/Blackcoin",
+            "label": "good first issue",
+            "technologies": [
+                "C++",
+                "Python"
+            ],
+            "description": "A cryptocurrency node and wallet with Python tooling for reproducing cryptographic test fixtures."
         }
     ]
 }
