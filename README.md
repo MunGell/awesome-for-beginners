@@ -348,6 +348,7 @@ If you would like to be guided through how to contribute to a repository on GitH
 ## TypeScript
 
 - [activist](https://github.com/activist-org/activist) _(label: good first issue)_ <br> activist.org is a network for political action that allows people to coordinate and collaborate on the issues that matter most to them.
+- [Cloud Data Status MCP](https://github.com/theluckystrike/cloud-data-status-mcp) _(label: good first issue)_ <br> Open MCP server that checks live cloud and data provider status pages.
 - [Amplication](https://github.com/amplication/amplication) _(label: good first issue)_ <br> Amplication is an open-source development tool. It helps you develop quality Node.js applications without spending time on repetitive coding tasks.
 - [appsmith](https://github.com/appsmithorg/appsmith) _(label: good first issue)_ <br> Drag & Drop internal tool builder
 - [Berry - Active development trunk for Yarn](https://github.com/yarnpkg/berry) _(label: good first issue)_ <br> Fast, reliable, and secure dependency management.
