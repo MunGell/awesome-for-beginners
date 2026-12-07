@@ -2060,6 +2060,18 @@
                 "TypeScript"
             ],
             "description": "An open-source, offline-first desktop toolkit for editing, organizing, converting, compressing, securing, and OCRing PDF files locally."
+        },
+        {
+            "name": "GitVerse",
+            "link": "https://github.com/TheVicky1/GitVerse",
+            "label": "good first issue",
+            "technologies": [
+                "Go",
+                "HTML",
+                "CSS",
+                "JavaScript"
+            ],
+            "description": "Free, open-source GitHub achievements tracker and Go CLI showing badge tiers, unlock history, and progress toward next milestones."
         }
     ]
 }
