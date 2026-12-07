@@ -15,7 +15,7 @@
         {
             "name": "ChurchCRM",
             "link": "https://github.com/ChurchCRM/CRM",
-            "label": ["good first issue", "help wanted"],
+            "label": "good first issue",
             "technologies": [ 
                 "PHP", 
                 "JavaScript"
