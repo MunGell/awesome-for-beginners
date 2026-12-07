@@ -2060,6 +2060,17 @@
                 "TypeScript"
             ],
             "description": "An open-source, offline-first desktop toolkit for editing, organizing, converting, compressing, securing, and OCRing PDF files locally."
+        },
+        {
+            "name": "SafaiOS",
+            "link": "https://github.com/TheVicky1/Safai_OS",
+            "label": "good first issue",
+            "technologies": [
+                "Python",
+                "TypeScript",
+                "React"
+            ],
+            "description": "AI-powered municipal waste detection, incident lifecycle management, and cleanup verification platform built with YOLOv8, FastAPI, Supabase, and React."
         }
     ]
 }
