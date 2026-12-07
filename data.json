@@ -2060,6 +2060,16 @@
                 "TypeScript"
             ],
             "description": "An open-source, offline-first desktop toolkit for editing, organizing, converting, compressing, securing, and OCRing PDF files locally."
+        },
+        {
+            "name": "Hema",
+            "link": "https://github.com/TheVicky1/Hema",
+            "label": "good first issue",
+            "technologies": [
+                "JavaScript",
+                "React"
+            ],
+            "description": "Real-time open-source community blood donor finder built with React 19 and Vite 7."
         }
     ]
 }
