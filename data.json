@@ -32,6 +32,16 @@
             "description": "Music game. Rhythm is just a click away!"
         },
         {
+            "name": "PACT OS",
+            "link": "https://github.com/TheVicky1/Pact_OS",
+            "label": "good first issue",
+            "technologies": [
+                "TypeScript",
+                "JavaScript"
+            ],
+            "description": "Local-first Personal Productivity & Accountability OS built with Next.js, React, Tailwind CSS, and Supabase, featuring time-blocked planning, focus timers, and proof-of-work verification."
+        },
+        {
             "name": "Uno Platform",
             "link": "https://github.com/unoplatform/uno",
             "label": "good first issue",
