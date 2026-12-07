@@ -13,6 +13,16 @@
     },
     "repositories": [
         {
+            "name": "ChurchCRM",
+            "link": "https://github.com/ChurchCRM/CRM",
+            "label": ["good first issue", "help wanted"],
+            "technologies": [ 
+                "PHP", 
+                "JavaScript"
+            ],
+            "description": "Free, open-source church management software built by churches and volunteers."
+        },
+        {
             "name": "MvvmCross",
             "link": "https://github.com/MvvmCross/MvvmCross",
             "label": "first-timers-only",
