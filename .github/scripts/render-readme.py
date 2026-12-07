@@ -1,4 +1,5 @@
 from jinja2 import Environment, FileSystemLoader
+from markupsafe import Markup
 import json
 
 DATAFILE = "./data.json"
@@ -8,6 +9,15 @@ TARGETFILE = "./README.md"
 
 def new_technology_dict(repo_technology):
     return {"link_id": repo_technology.lower(), "entries": []}
+
+# Descriptions may embed one intentional line break as a literal <br>; keep
+# that exact token and escape any other angle brackets, so no other markup
+# passes through. Every other field is escaped by the environment itself.
+def escape_description(text):
+    if not isinstance(text, str):
+        return text
+    parts = [p.replace("<", "&lt;").replace(">", "&gt;") for p in text.split("<br>")]
+    return Markup("<br>".join(parts))
 
 technologies = {}
 
@@ -25,9 +35,11 @@ for repository in data["repositories"]:
     for repo_technology in repo_technologies:
         if not technologies.get(repo_technology, False):
             technologies[repo_technology] = new_technology_dict(repo_technology)
-        technologies[repo_technology]["entries"].append(repository)
+        entry = dict(repository)
+        entry["description"] = escape_description(entry["description"])
+        technologies[repo_technology]["entries"].append(entry)
 
-env = Environment(loader=FileSystemLoader(TEMPLATEPATH))
+env = Environment(loader=FileSystemLoader(TEMPLATEPATH), autoescape=True)
 template = env.get_template(TEMPLATEFILE)
 
 categories = []
