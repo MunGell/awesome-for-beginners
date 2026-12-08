@@ -2060,6 +2060,17 @@
                 "TypeScript"
             ],
             "description": "An open-source, offline-first desktop toolkit for editing, organizing, converting, compressing, securing, and OCRing PDF files locally."
+        },
+        {
+            "name": "RUA",
+            "link": "https://github.com/Hebbian-Robotics/rua",
+            "label": "good first issue",
+            "technologies": [
+                "Rust",
+                "TypeScript",
+                "Python"
+            ],
+            "description": "An open-source toolkit for building LLM agents that observe and control physical SO-101 robot arms."
         }
     ]
 }
