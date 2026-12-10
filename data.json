@@ -2060,6 +2060,17 @@
                 "TypeScript"
             ],
             "description": "An open-source, offline-first desktop toolkit for editing, organizing, converting, compressing, securing, and OCRing PDF files locally."
+        },
+        {
+            "name": "DSA Cheatsheet",
+            "link": "https://github.com/Dash10107/dsa-cheatsheet",
+            "label": "good first issue",
+            "technologies": [
+                "Python",
+                "C++",
+                "Java"
+            ],
+            "description": "CI-verified Data Structures, Algorithms, and Competitive Programming templates in Python, C++20, and Java, with a zero-dependency CLI (PyPI & npm) and VS Code snippets extension."
         }
     ]
 }
