@@ -2032,6 +2032,15 @@
             "description": "A simple framework that automates ML/DL workflows by providing prebuilt trainers, templates, logging, configuration management, and much more."
         },
         {
+            "name": "MotorAssistEnv",
+            "link": "https://github.com/VirusHacks/parkinson-disease",
+            "label": "good first issue",
+            "technologies": [
+                "Python"
+            ],
+            "description": "An OpenEnv and Gymnasium reinforcement-learning benchmark for adaptive closed-loop Deep Brain Stimulation in Parkinson's disease (research simulator)."
+        },
+        {
             "name": "Img2Num",
             "link": "https://github.com/Ryan-Millard/Img2Num",
             "label": "good first issue",
