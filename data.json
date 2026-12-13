@@ -1020,6 +1020,15 @@
             "description": "An open-source curriculum for learning full-stack web development. There are a few \"Type: Good First Issue\" labelled issues, but any content addition/deletion issues seem reasonably beginner friendly."
         },
         {
+            "name": "Everyday Claude",
+            "link": "https://github.com/Potatohh/everyday-claude",
+            "label": "good first issue",
+            "technologies": [
+                "Markdown"
+            ],
+            "description": "Tested Claude skills for real-life paperwork (complaint letters, appeals, petitions), country by country, plus plain-language guides for non-programmers. Good first issues include README translations and 5-minute documentation fixes."
+        },
+        {
             "name": "Ravada",
             "link": "https://github.com/UPC/ravada",
             "label": "good first issue",
