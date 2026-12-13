@@ -2051,6 +2051,15 @@
                 "TypeScript"
             ],
             "description": "An open-source, offline-first desktop toolkit for editing, organizing, converting, compressing, securing, and OCRing PDF files locally."
+        },
+        {
+            "name": "ridgehop",
+            "link": "https://github.com/Joaquincuevas/ridgehop",
+            "label": "first-timers-only",
+            "technologies": [
+                "Python"
+            ],
+            "description": "Checks whether a LoRa/Meshtastic radio link works over real terrain and suggests repeater sites. Issues include the files to touch and step-by-step instructions."
         }
     ]
 }
