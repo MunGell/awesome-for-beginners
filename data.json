@@ -1340,6 +1340,15 @@
                 "Python"
             ],
             "description": "Optional static typing for Python."
+    },
+    {
+        "name": "Omna",
+        "link": "https://github.com/gaurjin/omna-plugin",
+        "label": "good first issue",
+        "technologies": [
+            "Python"
+        ],
+        "description": "A local proxy that masks secrets and PII before AI sees them."
         },
         {
             "name": "matplotlib",
