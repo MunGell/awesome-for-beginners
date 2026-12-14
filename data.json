@@ -2051,6 +2051,15 @@
                 "TypeScript"
             ],
             "description": "An open-source, offline-first desktop toolkit for editing, organizing, converting, compressing, securing, and OCRing PDF files locally."
+        },
+        {
+            "name": "agent-session-trail",
+            "link": "https://github.com/yashgupta-11/agent-session-trail",
+            "label": "good first issue",
+            "technologies": [
+                "TypeScript"
+            ],
+            "description": "Library and CLI that reads the local session history of coding agents (Claude Code, Codex, Gemini CLI, OpenCode and others) into one schema."
         }
     ]
 }
