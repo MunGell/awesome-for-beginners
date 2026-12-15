@@ -2051,6 +2051,16 @@
                 "TypeScript"
             ],
             "description": "An open-source, offline-first desktop toolkit for editing, organizing, converting, compressing, securing, and OCRing PDF files locally."
+        },
+        {
+            "name": "LibreSign",
+            "link": "https://github.com/LibreSign/libresign",
+            "label": "good first issue",
+            "technologies": [
+                "PHP",
+                "JavaScript"
+            ],
+            "description": "Free and open-source electronic and digital signatures for PDFs and documents."
         }
     ]
 }
