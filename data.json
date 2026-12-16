@@ -2051,6 +2051,15 @@
                 "TypeScript"
             ],
             "description": "An open-source, offline-first desktop toolkit for editing, organizing, converting, compressing, securing, and OCRing PDF files locally."
+        },
+        {
+            "name": "Clarent",
+            "link": "https://github.com/Joaquincuevas/clarent",
+            "label": "good first issue",
+            "technologies": [
+                "Python"
+            ],
+            "description": "Classic decision and engineering methods (CIA's ACH, Kepner-Tregoe, TRIZ) as small, tested Python tools for developers and AI agents. Issues spell out the core, the sources and the acceptance criteria."
         }
     ]
 }
