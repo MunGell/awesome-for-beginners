@@ -2051,6 +2051,15 @@
                 "TypeScript"
             ],
             "description": "An open-source, offline-first desktop toolkit for editing, organizing, converting, compressing, securing, and OCRing PDF files locally."
+        },
+        {
+            "name": "agentest",
+            "link": "https://github.com/srpadmanabhuni/agentest",
+            "label": "good first issue",
+            "technologies": [
+                "Python"
+            ],
+            "description": "Offline, deterministic tests for AI agents: checks recorded agent traces for wrong tool calls, skipped approvals and false success claims, with no LLM judge."
         }
     ]
 }
