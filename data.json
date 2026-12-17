@@ -2051,6 +2051,16 @@
                 "TypeScript"
             ],
             "description": "An open-source, offline-first desktop toolkit for editing, organizing, converting, compressing, securing, and OCRing PDF files locally."
+        },
+        {
+            "name": "Praxi-Bot",
+            "link": "https://github.com/emreocell/Praxi-Bot",
+            "label": "good first issue",
+            "technologies": [
+                "Rust",
+                "TypeScript"
+            ],
+            "description": "Local-first, open-source AI agent platform built with Rust and Tauri, with desktop automation, multi-agent workflows and permission controls."
         }
     ]
 }
