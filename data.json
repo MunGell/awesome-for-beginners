@@ -2051,6 +2051,15 @@
                 "TypeScript"
             ],
             "description": "An open-source, offline-first desktop toolkit for editing, organizing, converting, compressing, securing, and OCRing PDF files locally."
+        },
+        {
+            "name": "CrabbyFiles",
+            "link": "https://github.com/crabbyfiles/crabbyfiles",
+            "label": "good first issue",
+            "technologies": [
+                "Rust"
+            ],
+            "description": "A suite of 19 desktop apps (file explorer, browser, mail, PDF, terminal, and more) in pure Rust with its own UI engine, no webview and no telemetry. AI-assisted development is disclosed, and LLM-assisted contributors are welcome and credited."
         }
     ]
 }
