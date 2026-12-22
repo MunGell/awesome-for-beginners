@@ -2060,7 +2060,7 @@
                 "Python",
                 "TypeScript"
             ],
-            "description": "Open-source product analytics platform for understanding user behavior, with analytics, session replay, feature flags, experiments, and more."
+            "description": "An open-source product analytics platform that helps teams understand user behavior through product analytics, web analytics, session replay, feature flags, experiments, and surveys."
         },
         {
             "name": "Dify",
@@ -2070,7 +2070,7 @@
                 "Python",
                 "TypeScript"
             ],
-            "description": "Open-source platform for building AI applications, agents, and workflows with LLMs, tools, and knowledge bases."
+            "description": "An open-source platform for building, deploying, and managing AI applications and agents using visual workflows, large language models, tools, and knowledge bases."
         }
     ]
 }
