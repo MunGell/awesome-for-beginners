@@ -2051,6 +2051,15 @@
                 "TypeScript"
             ],
             "description": "An open-source, offline-first desktop toolkit for editing, organizing, converting, compressing, securing, and OCRing PDF files locally."
+        },
+        {
+            "name": "Advanced Hybrid RAG Engine",
+            "link": "https://github.com/ShashankS1011/advanced-hybrid-rag",
+            "label": "good first issue",
+            "technologies": [
+                "Python"
+            ],
+            "description": "Hybrid retrieval RAG engine (BM25 + ChromaDB + FlashRank cross-encoder reranking) with FastAPI SSE, Streamlit UI, stdio MCP server, and local Ollama support."
         }
     ]
 }
