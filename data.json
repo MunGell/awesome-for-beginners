@@ -2051,6 +2051,16 @@
                 "TypeScript"
             ],
             "description": "An open-source, offline-first desktop toolkit for editing, organizing, converting, compressing, securing, and OCRing PDF files locally."
+        },
+        {
+            "name": "Birthday Bloom",
+            "link": "https://github.com/naborajs/birthday-bloom",
+            "label": "good first issue",
+            "technologies": [
+                "TypeScript",
+                "JavaScript"
+            ],
+            "description": "Interactive happy birthday website & 3D digital card template built with React, Three.js, TypeScript, and Tailwind CSS featuring 3D cake cutting, multi-language i18n, and URL sharing."
         }
     ]
 }
