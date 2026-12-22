@@ -2051,6 +2051,16 @@
                 "TypeScript"
             ],
             "description": "An open-source, offline-first desktop toolkit for editing, organizing, converting, compressing, securing, and OCRing PDF files locally."
+        },
+        {
+            "name": "AIGov Core",
+            "link": "https://github.com/AIGovDev/aigov-core",
+            "label": "good first issue",
+            "technologies": [
+                "Rust",
+                "Python"
+            ],
+            "description": "Self-hosted AI governance runtime with deterministic authorization verdicts and verifiable audit exports."
         }
     ]
 }
