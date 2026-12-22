@@ -2061,6 +2061,16 @@
                 "TypeScript"
             ],
             "description": "Open-source product analytics platform for understanding user behavior, with analytics, session replay, feature flags, experiments, and more."
+        },
+        {
+            "name": "Dify",
+            "link": "https://github.com/langgenius/dify",
+            "label": "good first issue",
+            "technologies": [
+                "Python",
+                "TypeScript"
+            ],
+            "description": "Open-source platform for building AI applications, agents, and workflows with LLMs, tools, and knowledge bases."
         }
     ]
 }
