@@ -1442,6 +1442,15 @@
             "description": "Mem0 is a memory framework for LLM applications."
         },
         {
+            "name": "Manor AI",
+            "link": "https://github.com/manor-os/manor-ai",
+            "label": "good first issue",
+            "technologies": [
+                "Python"
+            ],
+            "description": "A self-hosted AI agent workspace where agents run tasks against your documents and tools, with human approval before sensitive actions."
+        },
+        {
             "name": "JRuby",
             "link": "https://github.com/jruby/jruby",
             "label": "beginner",
