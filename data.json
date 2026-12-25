@@ -2051,6 +2051,16 @@
                 "TypeScript"
             ],
             "description": "An open-source, offline-first desktop toolkit for editing, organizing, converting, compressing, securing, and OCRing PDF files locally."
+        },
+        {
+            "name": "TravelKit.dev Skills",
+            "link": "https://github.com/travelkitdev/skills",
+            "label": "good first issue",
+            "technologies": [
+                "JavaScript",
+                "Markdown"
+            ],
+            "description": "50 MIT-licensed travel engineering and trip-planning agent skills (flights, NDC, hotels, EU261/SHY-YOLCU passenger rights, ACRISS, MCT, GTFS-RT, booking safety) with YAML evals and a zero-dependency Node.js validator."
         }
     ]
 }
