@@ -2060,6 +2060,16 @@
                 "TypeScript"
             ],
             "description": "Read-only mode for AI browser agents: a Chrome extension that refuses write requests (send, post, edit, delete) on guarded sites before they leave the browser"
+        },
+        {
+            "name": "Praxi-Bot",
+            "link": "https://github.com/emreocell/Praxi-Bot",
+            "label": "good first issue",
+            "technologies": [
+                "Rust",
+                "TypeScript"
+            ],
+            "description": "Local-first, open-source AI agent platform built with Rust and Tauri, with desktop automation, multi-agent workflows and permission controls."
         }
     ]
         }
