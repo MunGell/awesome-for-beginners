@@ -1389,7 +1389,7 @@
         },
         {
             "name": "Flisk",
-            "link": "https://github.com/flisk-sh/flisk",
+            "link": "https://github.com/flisk-sh/flisk-cli",
             "label": "good first issue",
             "technologies": [
                 "TypeScript"
