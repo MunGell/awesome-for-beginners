@@ -2060,6 +2060,15 @@
                 "TypeScript"
             ],
             "description": "Read-only mode for AI browser agents: a Chrome extension that refuses write requests (send, post, edit, delete) on guarded sites before they leave the browser"
+        },
+        {
+            "name": "Profitmaker",
+            "link": "https://github.com/suenot/profitmaker",
+            "label": "good first issue",
+            "technologies": [
+                "TypeScript"
+            ],
+            "description": "Crypto trading terminal in the browser for 100+ exchanges, with your own widgets and modules, an HTTP API, a CLI and an MCP server."
         }
     ]
         }
