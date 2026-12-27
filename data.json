@@ -2060,6 +2060,15 @@
                 "TypeScript"
             ],
             "description": "Read-only mode for AI browser agents: a Chrome extension that refuses write requests (send, post, edit, delete) on guarded sites before they leave the browser"
+        },
+        {
+            "name": "Local Writing Studio",
+            "link": "https://github.com/FUNDSEARCHPRO/local-writing-studio",
+            "label": "good first issue",
+            "technologies": [
+                "Python"
+            ],
+            "description": "A Windows desktop app for drafting and revising books offline in English and Spanish with Tkinter and Ollama."
         }
     ]
         }
