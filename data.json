@@ -2060,6 +2060,15 @@
                 "TypeScript"
             ],
             "description": "Read-only mode for AI browser agents: a Chrome extension that refuses write requests (send, post, edit, delete) on guarded sites before they leave the browser"
+        },
+        {
+            "name": "agentest",
+            "link": "https://github.com/srpadmanabhuni/agentest",
+            "label": "good first issue",
+            "technologies": [
+                "Python"
+            ],
+            "description": "Offline, deterministic tests for AI agents: checks recorded agent traces for wrong tool calls, skipped approvals and false success claims, with no LLM judge."
         }
     ]
         }
