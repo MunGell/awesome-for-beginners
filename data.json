@@ -1099,6 +1099,17 @@
             ],
             "description": "A package that provides an easy way to integrate MailChimp with Laravel 5."
         },
+        
+        {
+          "name": "Sentry Laravel",
+          "link": "https://github.com/getsentry/sentry-laravel",
+          "label": "good first issue",
+          "technologies": [
+              "PHP"
+          ],
+          "description": "The official Laravel SDK for Sentry, enabling error monitoring and exception tracking in Laravel applications."
+        },
+
         {
             "name": "Appwrite",
             "link": "https://github.com/appwrite/appwrite",
