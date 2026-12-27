@@ -2060,6 +2060,15 @@
                 "TypeScript"
             ],
             "description": "Read-only mode for AI browser agents: a Chrome extension that refuses write requests (send, post, edit, delete) on guarded sites before they leave the browser"
+        },
+        {
+            "name": "sql-rewrite-scorecard",
+            "link": "https://github.com/zuhalsicim/sql-rewrite-scorecard",
+            "label": "good first issue",
+            "technologies": [
+                "Python"
+            ],
+            "description": "Formally verified (Lean 4 + Python) static gate, CLI, pre-commit hook, and GitHub Action that catches unsound SQL three-valued logic (NULL) query rewrites across SQLite, PostgreSQL, and MySQL."
         }
     ]
-        }
+}
