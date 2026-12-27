@@ -59,6 +59,16 @@
             "description": "A .NET library that makes it easier to create beautiful console applications."
         },
         {
+            "name": "OfficeAgent.NET",
+            "link": "https://github.com/ilia-sokolov/OfficeAgent.NET",
+            "label": "good first issue",
+            "technologies": [
+                ".NET",
+                "C#"
+            ],
+            "description": "A .NET library and MCP server for editing existing Word, PowerPoint and Excel files through validated plans."
+        },
+        {
             "name": "electron",
             "link": "https://github.com/electron/electron",
             "label": "good first issue",
