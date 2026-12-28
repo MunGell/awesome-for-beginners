@@ -2060,6 +2060,16 @@
                 "TypeScript"
             ],
             "description": "Read-only mode for AI browser agents: a Chrome extension that refuses write requests (send, post, edit, delete) on guarded sites before they leave the browser"
+        },
+        {
+            "name": "Guizo",
+            "link": "https://github.com/guizo-lang/guizo",
+            "label": "good first issue",
+            "technologies": [
+                "Rust",
+                "Python"
+            ],
+            "description": "An experimental, Rust-like language in which a program carries its own proof. Most first issues need only Python, or a small program in ordinary Rust."
         }
     ]
         }
