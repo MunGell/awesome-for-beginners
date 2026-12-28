@@ -2060,6 +2060,15 @@
                 "TypeScript"
             ],
             "description": "Read-only mode for AI browser agents: a Chrome extension that refuses write requests (send, post, edit, delete) on guarded sites before they leave the browser"
-        }
+        },
+    {
+      "name": "ContestX",
+      "link": "https://github.com/itsjayeshk/ContestX",
+      "label": "good first issue",
+      "technologies": [
+        "TypeScript"
+      ],
+      "description": "Web and Android contest tracker with schedules from seven programming platforms, bookmarks and personalized reminders."
+    }
     ]
         }
