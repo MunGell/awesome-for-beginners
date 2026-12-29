@@ -968,7 +968,7 @@
             "label": "good first issue",
             "technologies": [
                 "Julia"
-                
+            ],                
             "description": "The Julia Programming Language - A high-level, high-performance dynamic language for technical computing."
         },
         {
@@ -2061,3 +2061,4 @@
         }
     ]
         }
+],
