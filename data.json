@@ -12,6 +12,7 @@
         "C++": "c-2"
     },
     "repositories": [
+{"name": "manifestsift", "link": "https://github.com/Ajayprakashk7/manifestsift", "label": "good first issue", "technologies": ["TypeScript"], "description": "Offline security scanner for MCP configs and Agent Skills."},
         {
             "name": "MvvmCross",
             "link": "https://github.com/MvvmCross/MvvmCross",
