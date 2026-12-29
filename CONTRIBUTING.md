@@ -58,6 +58,8 @@ If you encounter an issue or have a suggestion that you don't want to implement 
 ### 4. **Additional Resources**
 For a more comprehensive guide on contributing to open-source projects, check out the [First Contributions](https://github.com/firstcontributions/first-contributions) repository.
 
+For a safe place to practice the GitHub contribution workflow, check out the [Good First Issue Practice Sandbox](https://github.com/jaanque/good-first-issue). It helps beginners practice forking repositories, creating branches, making commits, and submitting pull requests.
+
 ---
 
 Thank you for your contribution!
