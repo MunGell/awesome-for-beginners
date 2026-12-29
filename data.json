@@ -2060,6 +2060,16 @@
                 "TypeScript"
             ],
             "description": "Read-only mode for AI browser agents: a Chrome extension that refuses write requests (send, post, edit, delete) on guarded sites before they leave the browser"
+        },
+        {
+            "name": "Open Source Radar",
+            "link": "https://github.com/TanbirRamim/open-source-radar",
+            "label": "good first issue",
+            "technologies": [
+                "Python",
+                "Markdown"
+            ],
+            "description": "A twice-daily index of unclaimed beginner issues from active projects, plus a contribution guide and language quickstarts that newcomers help translate and extend."
         }
     ]
         }
