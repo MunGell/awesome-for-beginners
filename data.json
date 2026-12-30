@@ -1514,15 +1514,6 @@
             "description": "Opensource customer support platform which can be an alternative to Intercom, Zendesk, Drift, Crisp etc."
         },
         {
-            "name": "multiwoven",
-            "link": "https://github.com/Multiwoven/multiwoven",
-            "label": "good first issue",
-            "technologies": [
-                "Ruby"
-            ],
-            "description": "The open-source reverse ETL, data activation platform for modern data teams."
-        },
-        {
             "name": "Ruby on Rails",
             "link": "https://github.com/rails/rails",
             "label": "good first issue",
@@ -2032,6 +2023,16 @@
             "description": "A simple framework that automates ML/DL workflows by providing prebuilt trainers, templates, logging, configuration management, and much more."
         },
         {
+            "name": "Img2Num",
+            "link": "https://github.com/Ryan-Millard/Img2Num",
+            "label": "good first issue",
+            "technologies": [
+                "C++",
+                "JavaScript"
+            ],
+            "description": "Cross-platform raster-to-SVG vectorization library designed for natural images."
+        },
+        {
             "name": "Posnic",
             "link": "https://github.com/Posnic/POS",
             "label": "good first issue",
@@ -2052,6 +2053,15 @@
             "description": "An open-source, offline-first desktop toolkit for editing, organizing, converting, compressing, securing, and OCRing PDF files locally."
         },
         {
+            "name": "OnlyRead",
+            "link": "https://github.com/onlyreadai/onlyread",
+            "label": "good first issue",
+            "technologies": [
+                "TypeScript"
+            ],
+            "description": "Read-only mode for AI browser agents: a Chrome extension that refuses write requests (send, post, edit, delete) on guarded sites before they leave the browser"
+        },
+        {
             "name": "GSlider Blocks",
             "link": "https://github.com/noruzzamans/gslider-blocks",
             "label": "good first issue",
@@ -2062,4 +2072,4 @@
             "description": "Modern WordPress Gutenberg Carousel & Slider Blocks built with React, Swiper.js, and modern PHP architecture."
         }
     ]
-}
+        }
