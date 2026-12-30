@@ -2060,6 +2060,16 @@
                 "TypeScript"
             ],
             "description": "Read-only mode for AI browser agents: a Chrome extension that refuses write requests (send, post, edit, delete) on guarded sites before they leave the browser"
+        },
+        {
+            "name": "GSlider Blocks",
+            "link": "https://github.com/noruzzamans/gslider-blocks",
+            "label": "good first issue",
+            "technologies": [
+                "JavaScript",
+                "PHP"
+            ],
+            "description": "Modern WordPress Gutenberg Carousel & Slider Blocks built with React, Swiper.js, and modern PHP architecture."
         }
     ]
         }
