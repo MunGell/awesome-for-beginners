@@ -2060,6 +2060,15 @@
                 "TypeScript"
             ],
             "description": "Read-only mode for AI browser agents: a Chrome extension that refuses write requests (send, post, edit, delete) on guarded sites before they leave the browser"
+        },
+        {
+            "name": "Open Security Agent",
+            "link": "https://github.com/iannini25/open-security-agent",
+            "label": "good first issue",
+            "technologies": [
+                "Python"
+            ],
+            "description": "Open-source static security assessment toolkit and 33-tool local MCP server for coding agents covering access control, taint analysis, cryptography/post-quantum CBOM, Docker, Compose, and Kubernetes."
         }
     ]
         }
