@@ -2060,6 +2060,16 @@
                 "TypeScript"
             ],
             "description": "Read-only mode for AI browser agents: a Chrome extension that refuses write requests (send, post, edit, delete) on guarded sites before they leave the browser"
+        },
+        {
+            "name": "MergeForge",
+            "link": "https://github.com/Akash-C17/projecthub",
+            "label": "good first issue",
+            "technologies": [
+                "TypeScript",
+                "JavaScript"
+            ],
+            "description": "Student engineering hub with an interactive 3D molecular explorer and 99 starter project folders for first-time open-source PRs."
         }
     ]
-        }
+}
