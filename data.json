@@ -2060,6 +2060,15 @@
                 "TypeScript"
             ],
             "description": "Read-only mode for AI browser agents: a Chrome extension that refuses write requests (send, post, edit, delete) on guarded sites before they leave the browser"
+        },
+        {
+            "name": "Touchdown",
+            "link": "https://github.com/deepvariance/touchdown",
+            "label": "good first issue",
+            "technologies": [
+                "Rust"
+            ],
+            "description": "A coding agent for the terminal that runs your project's tests and keeps fixing until they pass."
         }
     ]
         }
