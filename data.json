@@ -2060,6 +2060,15 @@
                 "TypeScript"
             ],
             "description": "Read-only mode for AI browser agents: a Chrome extension that refuses write requests (send, post, edit, delete) on guarded sites before they leave the browser"
+        },
+        {
+            "name": "Krate",
+            "link": "https://github.com/incyashraj/krate",
+            "label": "good first issue",
+            "technologies": [
+                "Rust"
+            ],
+            "description": "A runtime that runs one sandboxed app file on macOS, Windows, Linux and in the browser. Issues are labelled by difficulty and say where in the code to look."
         }
     ]
         }
