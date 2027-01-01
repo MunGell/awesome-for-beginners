@@ -2060,6 +2060,15 @@
                 "TypeScript"
             ],
             "description": "Read-only mode for AI browser agents: a Chrome extension that refuses write requests (send, post, edit, delete) on guarded sites before they leave the browser"
+        },
+        {
+            "name": "Quarkus",
+            "link": "https://github.com/quarkusio/quarkus",
+            "label": "good first issue",
+            "technologies": [
+                "Java"
+            ],
+            "description": "A Java framework for building applications that run on the JVM or as native executables."
         }
     ]
         }
